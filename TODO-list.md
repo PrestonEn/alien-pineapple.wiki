@@ -7,4 +7,4 @@
 - [ ] find paper explaining alternative nmi
 - [ ] better understand random graph benchmark confimations
 - [ ] better understand mixing parameter
-
+- [ ] Jacard Similarity `http://www.leonidzhukov.net/hse/2015/networks/papers/GraphClustering_Schaeffer07.pdf`
